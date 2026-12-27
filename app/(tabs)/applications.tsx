@@ -44,21 +44,30 @@ export default function ApplicationsScreen() {
     <View style={[styles.container, { backgroundColor: colors.background }]}>
       <OfflineBanner />
 
-      <ScrollView
-        horizontal
-        showsHorizontalScrollIndicator={false}
-        contentContainerStyle={styles.chips}
-      >
-        <Chip label="All" selected={filter === 'all'} onPress={() => setFilter('all')} />
-        {APPLICATION_STATUSES.map((st) => (
+      <View style={styles.chipsWrapper}>
+        <ScrollView
+          horizontal
+          showsHorizontalScrollIndicator={false}
+          style={styles.chipsScroll}
+          contentContainerStyle={styles.chips}
+        >
           <Chip
-            key={st.value}
-            label={st.label}
-            selected={filter === st.value}
-            onPress={() => setFilter(st.value)}
+            label="All"
+            selected={filter === 'all'}
+            onPress={() => setFilter('all')}
+            style={styles.chipItem}
           />
-        ))}
-      </ScrollView>
+          {APPLICATION_STATUSES.map((st) => (
+            <Chip
+              key={st.value}
+              label={st.label}
+              selected={filter === st.value}
+              onPress={() => setFilter(st.value)}
+              style={styles.chipItem}
+            />
+          ))}
+        </ScrollView>
+      </View>
 
       {isLoading ? (
         <LoadingState label="Loading your applications..." />
@@ -140,7 +149,26 @@ export default function ApplicationsScreen() {
 
 const styles = StyleSheet.create({
   container: { flex: 1 },
-  chips: { paddingHorizontal: spacing.lg, paddingTop: spacing.md, paddingBottom: spacing.xs },
+  chipsWrapper: {
+    flexGrow: 0,
+    flexShrink: 0,
+  },
+  chipsScroll: {
+    flexGrow: 0,
+    flexShrink: 0,
+  },
+  chips: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: spacing.sm,
+    paddingHorizontal: spacing.lg,
+    paddingTop: spacing.md,
+    paddingBottom: spacing.sm,
+  },
+  chipItem: {
+    marginRight: 0,
+    marginBottom: 0,
+  },
   list: { padding: spacing.lg, paddingTop: spacing.sm, flexGrow: 1 },
   card: { marginBottom: spacing.md, padding: spacing.md },
   topRow: {
