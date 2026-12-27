@@ -13,8 +13,31 @@
       "associatedDomains": []
     },
     "android": {
+      "googleServicesFile": "./google-services.json",
       "package": "com.applyghanti.app",
       "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "applyghanti",
+              "host": "reset-password"
+            },
+            {
+              "scheme": "applyghanti",
+              "host": "verify-email"
+            },
+            {
+              "scheme": "applyghanti",
+              "host": "auth"
+            }
+          ],
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ]
+        },
         {
           "action": "VIEW",
           "autoVerify": true,
@@ -62,6 +85,12 @@
       },
       "router": {}
     },
-    "owner": "applyghanti"
+    "owner": "applyghanti",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/f250b28a-1d6f-415e-82dd-9e9675e02f4e"
+    }
   }
 }

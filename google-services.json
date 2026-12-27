@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "234841054685",
+    "project_id": "applyghanti-492c2",
+    "storage_bucket": "applyghanti-492c2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:234841054685:android:5b395748bea17cbcb7aa34",
+        "android_client_info": {
+          "package_name": "com.applyghanti.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD00pXoBwNBvVLCybJtIG-QZReUAzxlIYg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
