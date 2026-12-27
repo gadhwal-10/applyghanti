@@ -28,6 +28,14 @@ An Android app to track government and banking vacancies, save and mark applicat
 - **Notifications:** Firebase Cloud Messaging via Expo, Resend for email
 - **Builds:** EAS Build and EAS Update
 
+## Monitoring
+
+<img width="800" height="400" alt="Grafana" src="https://github.com/user-attachments/assets/2a8554b4-d396-446e-8ae4-ee94df194f57" />
+
+
+Grafana dashboard tracking new users, notifications, vacancy status and collector runs, using read-only database views.
+
+
 ## Setup
 
 1. Install dependencies:
