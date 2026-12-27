@@ -18,7 +18,7 @@ function isAllowedUrl(value: string): boolean {
     const host = url.hostname.toLowerCase();
     return (
       url.protocol === 'https:' &&
-      ['gov.in', 'nic.in', 'ibps.in', 'sbi.co.in', 'rbi.org.in'].some(
+      ['gov.in', 'nic.in', 'bank.in', 'ac.in', 'res.in', 'ibps.in', 'sbi.co.in', 'rbi.org.in'].some(
         (d) => host === d || host.endsWith(`.${d}`)
       )
     );
