@@ -1,0 +1,16 @@
+{
+  "build": {
+    "preview": {
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://ahpzkfamrxgctmheavfq.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "sb_publishable_aTqebckzH0nZ8vR6tLTccQ_sU2a3S4S",
+        "EXPO_PUBLIC_APP_SCHEME": "applyghanti",
+        "EXPO_PUBLIC_EAS_PROJECT_ID": "f250b28a-1d6f-415e-82dd-9e9675e02f4e"
+      }
+    }
+  }
+}
