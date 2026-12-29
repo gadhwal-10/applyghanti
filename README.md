@@ -30,8 +30,7 @@ An Android app to track government and banking vacancies, save and mark applicat
 
 ## Monitoring
 
-<img width="800" height="400" alt="Grafana" src="https://github.com/user-attachments/assets/2a8554b4-d396-446e-8ae4-ee94df194f57" />
-
+<img width="800" height="410" alt="grafana" src="https://github.com/user-attachments/assets/8d5b7617-f5c7-4ede-9f1b-1739dd34dc74" />
 
 Grafana dashboard tracking new users, notifications, vacancy status and collector runs, using read-only database views.
 
