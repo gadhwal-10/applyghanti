@@ -35,35 +35,6 @@ An Android app to track government and banking vacancies, save and mark applicat
 Grafana dashboard tracking new users, notifications, vacancy status and collector runs, using read-only database views.
 
 
-## Setup
-
-1. Install dependencies:
-   ```bash
-   npm install
-   ```
-2. Copy `.env.example` to `.env` and add your Supabase URL and publishable key.
-3. Put server secrets (Gemini, Resend, cron secret) in `supabase/.env`. Never commit this file.
-4. Set up the backend:
-   ```bash
-   npx supabase login
-   npx supabase link --project-ref YOUR_PROJECT_REF
-   npx supabase db push --remote
-   npx supabase secrets set --env-file supabase/.env
-   npx supabase functions deploy collect-vacancies --no-verify-jwt
-   npx supabase functions deploy dispatch-notifications --no-verify-jwt
-   npx supabase functions deploy admin-trigger-collect
-   npx supabase functions deploy extract-pdf
-   npx supabase functions deploy delete-account
-   npx supabase functions deploy auth-guard
-   ```
-5. Run the app:
-   ```bash
-   npx expo start
-   ```
-   Push notifications need a development or APK build, not Expo Go.
-
-See `SETUP.md` for more details.
-
 ## Build and update
 
 ```bash
